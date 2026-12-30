@@ -30,7 +30,8 @@ Bug detection check (this also overwrites results.csv, so rerun the commands abo
 ## Results
 - Correct design: 19 passed, 0 failed.
 - Faulty design (reset ignored): 17 passed, 2 failed (T16, S02).
-
+- Vivado 2024.1 (XSim, behavioral): 19 passed, 0 failed. See vivado_*.png screenshots.
+  
 ## Changes from Task 2
 Adds a results file, empty-field handling, synthetic cases in CSV and a fault check.
 
