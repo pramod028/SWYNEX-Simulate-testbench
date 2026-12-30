@@ -1,0 +1,4 @@
+case_id,reset,enable,input_a,input_b,expected_output
+S01,0,1,1,,x
+S02,1,1,1,,0
+S03,0,1,z,1,x

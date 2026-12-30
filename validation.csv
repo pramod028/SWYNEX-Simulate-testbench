@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (practice row T08: r=0 en=1 a=1 b=1)",1,1,PASS,simulation.log line T08
+T02,"Missing or empty input (synthetic S01: input_b empty)",x,x,PASS,simulation.log line S01
+T03,"Constraint violation (synthetic S03: input_a=z; inputs must be 0 or 1)",x,x,PASS,simulation.log line S03
